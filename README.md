@@ -4,6 +4,7 @@ Healthy Bites is a small website I created during my diploma to practise coding 
 I used this project to show how I approach manual testing, write test cases, report bugs, and build simple automation.
 
 This project represents my QA skills as a beginner learning automation.
+https://thiliniya.github.io/healthy_bites_website/
 
 ---
 ## 🖼️ Preview
