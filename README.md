@@ -41,7 +41,7 @@ These documents show how I think as a QA and how I test a simple website.
 
 ---
 
-## 🧪 Automation (Coming Soon)
+## 🧪 Automation 
 
 I will add beginner‑friendly Selenium C# tests in the **automation** folder.
 
