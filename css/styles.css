@@ -348,4 +348,7 @@ footer {
         display: block;
         overflow-x: auto;
     }
+        .homepage .navbar {
+        position: absolute;
+    }
 }
