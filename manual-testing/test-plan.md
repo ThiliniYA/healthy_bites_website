@@ -19,7 +19,7 @@ This test plan outlines the manual testing approach to ensure the website is fun
 - Accessibility testing (Lighthouse, keyboard)
 
 ### Out of Scope
-- Testing on real mobile devices
+- Android devices and other iPhone models.
 - Performance testing  
 - Security testing  
 - Backend/API testing (no backend available)
@@ -86,6 +86,7 @@ Pages included in testing:
 - Bug Reports  
 - Screenshots  
 - Automation (Selenium C#)
+- Test summary
 
 ---
 
