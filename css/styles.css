@@ -351,4 +351,7 @@ footer {
         .homepage .navbar {
         position: absolute;
     }
+    body:not(.homepage) .navbar {
+    background-color: #5f5d17;
+}
 }
