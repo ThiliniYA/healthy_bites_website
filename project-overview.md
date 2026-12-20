@@ -2,7 +2,7 @@
 
 Healthy Bites is a small website I originally created during my diploma to practise basic coding.
 Later, I used this same website to build my QA skills by doing manual testing and automation.
-This project shows how I test a simple website from start to finish — planning, execution, defect reporting, and automation.
+This project shows how I test a simple website from start to finish. Planning, execution, defect reporting, and automation.
 
 ## 📌 What This Project Includes
 - A static website with three pages
