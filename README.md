@@ -49,19 +49,24 @@ These documents show how I think as a QA and how I test a simple website.
 
 ---
 
-## 🧪 Automation 
+## 🧪 Automation
 
-I will add beginner‑friendly Selenium C# tests in the **automation** folder.
+The **automation** folder has 11 Selenium C# tests that I wrote myself.
 
-The goal is to show:
+- Built with C#, Selenium WebDriver and NUnit
+- Uses the Page Object Model (each page has its own class)
+- Test names match the manual test case IDs, for example `TC001_VerifyHomePageLoads`
 
-- basic automation skills  
-- page object model  
-- simple test structure  
-- clear naming  
-- easy‑to‑run tests  
+### How to run the tests
 
-This will help me demonstrate that I understand automation basics and can learn new tools quickly.
+You need the .NET 8 SDK and Google Chrome installed. Then run:
+
+```
+cd automation
+dotnet test
+```
+
+The tests open the local HTML files, so you don't need a web server. See [automation/README.md](automation/README.md) for more details.
 
 ---
 
