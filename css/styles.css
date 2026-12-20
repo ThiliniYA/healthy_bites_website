@@ -328,3 +328,17 @@ footer {
     padding: 2rem;
     margin-top: 3rem;
 }
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+    .logo a {
+        font-size: 1.4em;
+    }
+    .navbar ul li {
+        margin: 0 8px;
+    }
+}
