@@ -15,10 +15,11 @@ This test plan outlines the manual testing approach to ensure the website is fun
 - Form validation  
 - Content verification  
 - Cross‑browser testing (Chrome, Edge)  
-- Responsive testing (desktop only)
+- Responsive testing (desktop, Chrome DevTools phone view, and a real iPhone 14 Pro Max)
+- Accessibility testing (Lighthouse, keyboard)
 
 ### Out of Scope
-- Mobile testing  
+- Testing on real mobile devices
 - Performance testing  
 - Security testing  
 - Backend/API testing (no backend available)
@@ -32,6 +33,8 @@ This test plan outlines the manual testing approach to ensure the website is fun
 - Confirm images and content display correctly  
 - Check error messages appear when expected  
 - Ensure user experience is consistent across pages
+- Check the layout works on small screens (375px wide)
+- Check the site is usable with a keyboard and a screen reader
 
 ---
 
@@ -50,13 +53,16 @@ Pages included in testing:
 - Positive and negative testing  
 - Boundary value testing (for form fields)  
 - Visual inspection for layout issues
+- Accessibility audit with Lighthouse
+- Regression testing after each fix
 
 ---
 
 ## 6. Test Environment
-- **OS:** Windows 10 / Windows 11  
-- **Browsers:** Chrome (latest), Edge (latest)  
-- **Tools:** Browser DevTools, GitHub
+- **OS:** Windows 10 / Windows 11
+- **Browsers:** Chrome (latest), Edge (latest)
+- **Mobile:** iPhone 14 Pro Max, Safari (iOS)
+- **Tools:** Chrome DevTools (device toolbar), Lighthouse, GitHub
 
 ---
 
@@ -84,5 +90,5 @@ Pages included in testing:
 ---
 
 ## 9. Approval
-Prepared by: **Thilini (QA Engineer)**  
-Reviewed by: *N/A – personal project*
+Prepared by: **Thilini Amarasekara (Junior QA – personal project)**
+
