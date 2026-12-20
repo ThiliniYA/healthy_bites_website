@@ -45,7 +45,7 @@ The `automation` folder contains a Selenium C# test suite covering:
 - Register form validation (positive and negative cases)
 - a test that documents the known email-validation bug, so it's caught if behaviour ever changes
 
-Built using **C#, Selenium WebDriver, and NUnit**, following the **Page Object Model**. See (automation/README.md) for setup and run instructions.
+Built using **C#, Selenium WebDriver, and NUnit**, following the **Page Object Model**. See [automation/README.md](automation/README.md) for setup and run instructions.
 
 ## 🎯 Why This Project Matters
 Healthy Bites is important in my QA journey because:
