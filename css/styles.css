@@ -341,4 +341,11 @@ footer {
     .navbar ul li {
         margin: 0 8px;
     }
+        .navbar {
+        position: static;
+    }
+    table {
+        display: block;
+        overflow-x: auto;
+    }
 }
