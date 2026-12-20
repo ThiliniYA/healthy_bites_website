@@ -5,7 +5,7 @@
 
 I built the Healthy Bites website during my diploma to practise coding (HTML, CSS and JavaScript).
 
-Outside my diploma, I came back to it on my own to practise QA. The testing work here is my own, and not part of any assignment:
+Outside my diploma work, I also used it to practise QA on my own. This work includes:
 - Test plan and test cases
 - Manual testing and bug reports
 - Selenium C# automation tests
