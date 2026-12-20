@@ -1,8 +1,14 @@
 # Healthy Bites – QA Portfolio Project
 **Live demo:** [thiliniya.github.io/healthy_bites_website](https://thiliniya.github.io/healthy_bites_website/)
 
-Healthy Bites is a small website I created during my diploma to practise coding (HTML, CSS and JavaScript).  
-I used this project to show how I approach manual testing, write test cases, report bugs, and build simple automation.
+I built the Healthy Bites website during my diploma to practise coding (HTML, CSS and JavaScript).
+
+After my diploma, I came back to it on my own to practise QA. The testing work here is my own, and not part of any assignment:
+- Test plan and test cases
+- Manual testing and bug reports
+- Selenium C# automation tests
+
+I am a beginner learning automation, and I use this project to keep building my skills.
 
 This project represents my QA skills as a beginner learning automation.
 
