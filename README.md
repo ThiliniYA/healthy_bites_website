@@ -1,16 +1,17 @@
 # Healthy Bites – QA Portfolio Project
 **Live demo:** [thiliniya.github.io/healthy_bites_website](https://thiliniya.github.io/healthy_bites_website/)
 
+**Tech used:** HTML, CSS, JavaScript, C#, Selenium WebDriver, NUnit, .NET 8
+
 I built the Healthy Bites website during my diploma to practise coding (HTML, CSS and JavaScript).
 
-After my diploma, I came back to it on my own to practise QA. The testing work here is my own, and not part of any assignment:
+Outside my diploma, I came back to it on my own to practise QA. The testing work here is my own, and not part of any assignment:
 - Test plan and test cases
 - Manual testing and bug reports
 - Selenium C# automation tests
 
 I am a beginner learning automation, and I use this project to keep building my skills.
 
-This project represents my QA skills as a beginner learning automation.
 
 
 ---
