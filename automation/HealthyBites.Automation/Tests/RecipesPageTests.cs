@@ -1,22 +1,18 @@
-﻿using NUnit.Framework;
+using NUnit.Framework;
 using OpenQA.Selenium;
-using HealthyBites.Automation.Drivers;
 using HealthyBites.Automation.Config;
 using HealthyBites.Automation.Pages;
 
 namespace HealthyBites.Automation.Tests
 {
     [TestFixture]
-    public class RecipesPageTests
+    public class RecipesPageTests: BaseTest
     {
-        private IWebDriver driver = null!;
         private RecipesPage recipesPage = null!;
 
         [SetUp]
-        public void SetUp()
+        public void OpenRecipesPage()
         {
-            var driverFactory = new DriverFactory("chrome");
-            driver = driverFactory.Driver;
             recipesPage = new RecipesPage(driver);
             driver.Navigate().GoToUrl(TestConfig.GetPageUrl("recipes.html"));
         }
@@ -41,13 +37,6 @@ namespace HealthyBites.Automation.Tests
             recipesPage.ClickHomeLink();
 
             Assert.That(driver.Title, Is.EqualTo("HEALTHY BITES - Home"));
-        }
-
-        [TearDown]
-        public void TearDown()
-        {
-            driver?.Quit();
-            driver?.Dispose();
         }
     }
 }
