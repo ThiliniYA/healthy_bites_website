@@ -32,10 +32,12 @@ I performed manual testing to check:
 All manual testing documents are inside the `manual-testing` folder.
 
 ## 🐞 Bugs Found
-I found real issues during testing, including:
-- invalid email accepted with no clear error message
-- embedded YouTube video on the home page doesn't load
-- weak password validation (no character restrictions beyond length)
+I found 5 bugs during testing. 2 are fixed and retested, and 3 are still open:
+- invalid email accepted with no clear error message (open)
+- embedded YouTube video on the home page doesn't load (open)
+- weak password validation, no character restrictions beyond length (open)
+- low contrast on the menu text on Recipes and Register (fixed and retested)
+- menu cut off and covering page titles on mobile (fixed and retested)
 
 These bugs are documented with steps, expected results, and actual results in `bug-reports.md`.
 
