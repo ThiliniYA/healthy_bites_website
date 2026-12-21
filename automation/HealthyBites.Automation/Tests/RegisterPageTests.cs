@@ -1,22 +1,18 @@
-﻿using NUnit.Framework;
+using NUnit.Framework;
 using OpenQA.Selenium;
-using HealthyBites.Automation.Drivers;
 using HealthyBites.Automation.Config;
 using HealthyBites.Automation.Pages;
 
 namespace HealthyBites.Automation.Tests
 {
     [TestFixture]
-    public class RegisterPageTests
+    public class RegisterPageTests : BaseTest
     {
-        private IWebDriver driver = null!;
         private RegisterPage registerPage = null!;
 
         [SetUp]
-        public void SetUp()
+        public void OpenRegisterPage()
         {
-            var driverFactory = new DriverFactory("chrome");
-            driver = driverFactory.Driver;
             registerPage = new RegisterPage(driver);
             driver.Navigate().GoToUrl(TestConfig.GetPageUrl("register.html"));
         }
@@ -37,6 +33,7 @@ namespace HealthyBites.Automation.Tests
             // First name left empty; everything else valid
             registerPage.FillForm("", "Amarasekara", "thilini@example.com",
                                    "0211234567", "pass123", "pass123");
+            registerPage.ClickRegister();
             registerPage.ClickRegister();
 
             // Browser validation blocks form submission
@@ -77,13 +74,6 @@ namespace HealthyBites.Automation.Tests
             registerPage.ClickRegister();
 
             Assert.That(registerPage.GetMessageText(), Does.Contain("Passwords do not match"));
-        }
-
-        [TearDown]
-        public void TearDown()
-        {
-            driver?.Quit();
-            driver?.Dispose();
         }
     }
 }
