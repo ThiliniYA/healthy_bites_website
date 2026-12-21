@@ -66,7 +66,7 @@ namespace HealthyBites.Automation.Tests
         }
 
         [Test]
-        public void TC033_PasswordMismatch_ShowsErrorMessage()
+        public void TC019_PasswordMismatch_ShowsErrorMessage()
         {
             // HTML5 validation passes, but the site checks that both passwords match
             registerPage.FillForm("Thilini", "Amarasekara", "thilini@example.com",
