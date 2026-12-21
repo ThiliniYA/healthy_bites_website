@@ -30,7 +30,8 @@ I am a beginner learning automation, and I use this project to keep building my 
 - Bug reports with steps and expected results  
 - A simple test plan  
 - A test summary  
-- Basic automation (Selenium C#) 
+- Basic automation (Selenium C#)
+- Mobile and accessibility testing (Lighthouse score 100 on all pages) 
 - Clean project structure  
 - My ability to learn and improve
 
