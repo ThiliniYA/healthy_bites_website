@@ -34,7 +34,7 @@ namespace HealthyBites.Automation.Tests
             registerPage.FillForm("", "Amarasekara", "thilini@example.com",
                                    "0211234567", "pass123", "pass123");
             registerPage.ClickRegister();
-            registerPage.ClickRegister();
+          
 
             // Browser validation blocks form submission
             Assert.That(registerPage.GetMessageText(), Is.Empty);
