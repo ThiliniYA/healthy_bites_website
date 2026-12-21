@@ -52,6 +52,28 @@ These documents show how I think as a QA and how I test a simple website.
 
 ---
 
+## 🐞 Bugs Found
+
+I found **5 bugs**. **2 are fixed and retested**, and 3 are still open.
+
+| Bug | Problem | Status |
+|---|---|---|
+| 001 | Invalid email has no clear error message | Open |
+| 002 | YouTube video on Home page does not load | Open |
+| 003 | Password allows any characters | Open |
+| 004 | Menu text has low contrast (Lighthouse 96) | Fixed and retested |
+| 005 | Menu cut off and covers titles on mobile | Fixed and retested |
+
+Full details are in [bug-reports.md](manual-testing/bug-reports.md).
+
+**Bug 004: before and after the fix**
+
+| Before | After |
+|---|---|
+| [Before fix](manual-testing/Screenshots/Recipe_before_Fix.png) | [After fix](manual-testing/Screenshots/Recipe_After_Fix.png) |
+
+---
+
 ## 🧪 Automation
 
 The **automation** folder has 11 Selenium C# tests that I wrote myself.
