@@ -12,7 +12,12 @@ namespace HealthyBites.Automation.Drivers
         {
             if (browser.ToLower() == "chrome")
             {
-                Driver = new ChromeDriver();
+               var options = new ChromeOptions();
+               if (Environment.GetEnvironmentVariable("CI") == "true")
+                {
+                    options.AddArgument("--headless=new");
+                }
+                Driver = new ChromeDriver(options);
             }
             else if (browser.ToLower() == "edge")
             {
