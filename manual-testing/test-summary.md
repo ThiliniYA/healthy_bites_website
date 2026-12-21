@@ -15,7 +15,7 @@ The following areas were covered:
 - Positive and negative test scenarios
 
 ## 3. Overall Result
-The website is functional and stable for desktop use.
+The website is functional and stable on desktop and mobile.
 All pages load correctly, and navigation works as expected.
 Content displays properly, and the layout remains consistent across tested browsers.
 
