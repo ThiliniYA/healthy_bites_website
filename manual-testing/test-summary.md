@@ -73,5 +73,5 @@ Manual testing is complete, and the project has since been extended with automat
 - Checked that the fixes did not break the Home page (regression testing)
 
 **Result**
-- All round 2 test cases pass
+- All test cases pass
 - Lighthouse accessibility score is 100 on all 3 pages
