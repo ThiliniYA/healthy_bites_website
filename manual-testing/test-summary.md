@@ -62,7 +62,7 @@ Manual testing is complete, and the project has since been extended with automat
 **What I tested**
 - Mobile layout in Chrome DevTools (iPhone SE) and on a real iPhone 14 Pro Max (Safari)
 - Accessibility with Lighthouse and keyboard-only testing
-- Test cases TC-027 to TC-032
+- Test cases TC-028 to TC-033
 
 **What I found**
 - The menu was cut off on phones, and it covered page titles (Bug 005)
