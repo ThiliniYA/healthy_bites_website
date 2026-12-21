@@ -105,7 +105,7 @@ Before and after screenshots are in the `Screenshots` folder.
 **Severity:** High
 **Priority:** High
 **Page:** All pages (mobile view)
-**Status:** Fixed and retested (see TC-027 and TC-029)
+**Status:** Fixed and retested (see TC-028 and TC-030)
 
 ### Description
 On small screens, the menu bar is wider than the screen. The "Register" link is pushed off the screen, so mobile users cannot reach the Register page from the menu. The logo also wraps onto two lines. On Recipes and Register, the menu covers the page title.
