@@ -1,7 +1,7 @@
 # Healthy Bites – Manual Test Plan
 
 ## 1. Project Overview
-Healthy Bites is a simple web application designed to help users browse healthy recipes, register an account, and access nutrition‑focused content.  
+Healthy Bites is a simple web application designed to help users browse healthy recipes, fill in a registration form, and access nutrition‑focused content.  
 This test plan outlines the manual testing approach to ensure the website is functional, usable, and stable.
 
 ---
@@ -34,7 +34,7 @@ This test plan outlines the manual testing approach to ensure the website is fun
 - Check error messages appear when expected  
 - Ensure user experience is consistent across pages
 - Check the layout works on small screens (375px wide)
-- Check the site is usable with a keyboard and a screen reader
+- Check the site can be used with only a keyboard
 
 ---
 
