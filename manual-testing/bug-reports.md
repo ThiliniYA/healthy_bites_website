@@ -76,7 +76,7 @@ Password accepts any characters.
 **Severity:** Medium
 **Priority:** Medium
 **Page:** `recipes.html`, `register.html`
-**Status:** Fixed and retested (see TC-030)
+**Status:** Fixed and retested (see TC-031)
 
 ### Description
 The menu bar uses a see-through background colour (`#8b892281`). On the Home page, there is a dark photo behind it, so the white text is easy to read. On Recipes and Register the background behind it is white, so the menu bar looks pale and the white text is hard to read. Lighthouse reported: "Background and foreground colors do not have a sufficient contrast ratio."
