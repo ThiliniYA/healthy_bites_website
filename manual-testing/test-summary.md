@@ -38,10 +38,12 @@ All issues are documented in `bug-reports.md`.
 > Note: The site has no backend, so form submissions are not saved or processed server-side. This is expected behaviour per the project scope (see Test Plan, Section 2 & 7) and is not counted as a defect.
 
 ## 5. Defect Summary
-- Total defects found: 3
-- High severity: 1
-- Medium severity: 1
-- Low severity: 1
+- Total defects found: 5 
+- High severity: 2 (Bug 002, Bug 005)
+- Medium severity: 2 (Bug 001, Bug 004)
+- Low severity: 1 (Bug 003)
+- Fixed and retested: 2 (Bug 004, Bug 005)
+- Open: 3 (Bug 001, Bug 002, Bug 003)
 
 ## 6. Recommendations
 - Add client-side validation with a clear, visible error message for invalid email formats
@@ -54,3 +56,22 @@ Healthy Bites works well as a simple static website.
 The core pages behave as expected, and the user experience is smooth for basic browsing.
 The issues found are minor and well understood.
 Manual testing is complete, and the project has since been extended with automated regression tests covering navigation and Register form validation (see `automation/` folder).
+
+## 8. Testing Mobile & Accessibility
+
+**What I tested**
+- Mobile layout in Chrome DevTools (iPhone SE) and on a real iPhone 14 Pro Max (Safari)
+- Accessibility with Lighthouse and keyboard-only testing
+- Test cases TC-027 to TC-032
+
+**What I found**
+- The menu was cut off on phones, and it covered page titles (Bug 005)
+- Low contrast on the menu text on Recipes and Register. Lighthouse score was 96 (Bug 004)
+
+**What I did**
+- Fixed both bugs with CSS, then retested all 3 pages
+- Checked that the fixes did not break the Home page (regression testing)
+
+**Result**
+- All round 2 test cases pass
+- Lighthouse accessibility score is 100 on all 3 pages
