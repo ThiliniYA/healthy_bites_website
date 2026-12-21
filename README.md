@@ -1,4 +1,5 @@
 # Healthy Bites – QA Portfolio Project
+[![Selenium Tests](https://github.com/ThiliniYA/healthy_bites_website/actions/workflows/tests.yml/badge.svg)](https://github.com/ThiliniYA/healthy_bites_website/actions/workflows/tests.yml)
 **Live demo:** [thiliniya.github.io/healthy_bites_website](https://thiliniya.github.io/healthy_bites_website/)
 
 **Tech used:** HTML, CSS, JavaScript, C#, Selenium WebDriver, NUnit, .NET 8
