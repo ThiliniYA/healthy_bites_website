@@ -71,7 +71,7 @@ Full details are in [bug-reports.md](manual-testing/bug-reports.md).
 | Before | After |
 |---|---|
 | ![Before fix](manual-testing/Screenshots/Recipe_before_Fix.png) | ![After fix](manual-testing/Screenshots/Recipe_After_Fix.png) |
-| ![Before fix](manual-testing/Screenshots/Register_before_Fix.png) | ![After fix](manual-testing/Screenshots/Register_After_Fix.png) |
+| ![Before fix](manual-testing/Screenshots/Register_Before_Fix.png) | ![After fix](manual-testing/Screenshots/Register_After_Fix.png) |
 ---
 
 ## 🧪 Automation
